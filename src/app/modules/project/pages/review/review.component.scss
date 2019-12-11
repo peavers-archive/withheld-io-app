@@ -45,3 +45,17 @@ ul {
   display: inline-block;
   margin-right: 5px;
 }
+
+.message {
+  font-size: 14px;
+  color: rgba(36, 41, 46, 0.71);
+  padding: 8px 10px;
+  background-color: #fafbfc;
+  font-weight: 700;
+  font-family: SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace;
+  margin-bottom: 37px;
+
+  p {
+    padding: 10px;
+  }
+}
