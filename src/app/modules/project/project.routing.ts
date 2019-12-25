@@ -2,8 +2,6 @@ import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 import { DefaultComponent } from './pages/default/default.component';
 import { ReviewComponent } from './pages/review/review.component';
-import { ReviewResolver } from './pages/review/review.resolver';
-import { AdminComponent } from './pages/admin/admin.component';
 
 export const routes: Routes = [
   {
@@ -15,12 +13,7 @@ export const routes: Routes = [
       },
       {
         path: 'review/:id',
-        component: ReviewComponent,
-        resolve: { data: ReviewResolver }
-      },
-      {
-        path: 'admin',
-        component: AdminComponent
+        component: ReviewComponent
       }
     ]
   }
@@ -30,5 +23,4 @@ export const routes: Routes = [
   imports: [RouterModule.forChild(routes)],
   exports: [RouterModule]
 })
-export class CircleRoutingModule {
-}
+export class CircleRoutingModule {}
